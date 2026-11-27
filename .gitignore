@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak*
+*.old
+data/
+*.joblib
+mlenv/
